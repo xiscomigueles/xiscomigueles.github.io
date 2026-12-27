@@ -1,4 +1,4 @@
-import React, { useState, useRef, useContext, useEffect } from 'react';
+import React, { useState, useRef, useContext, useEffect } from "react";
 import LanguageContext from '../LanguageContext';
 import './LanguageSwitcher.css';
 
