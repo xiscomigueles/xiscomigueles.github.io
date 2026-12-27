@@ -1,5 +1,4 @@
 import React, {useContext} from "react";
-import { Link } from "react-router-dom";
 
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faChevronRight } from "@fortawesome/free-solid-svg-icons";
@@ -9,7 +8,7 @@ import translations from "../../data/translations";
 import "./styles/article.css";
 
 const Article = (props) => {
-	const { title, description, date, link, logo } = props;
+	const { title, description, date, logo } = props;
 	// Obtener idioma actual
   const { language } = useContext(LanguageContext);
   const INFO = translations[language];
@@ -36,13 +35,11 @@ const Article = (props) => {
 						{description}
 					</div>
 					<div className="homepage-article-link">
-						<Link to={link}>
-							{INFO.articles.readButton}{" "}
-							<FontAwesomeIcon
-								style={{ fontSize: "10px" }}
-								icon={faChevronRight}
-							/>
-						</Link>
+						{INFO.articles.readButton}{" "}
+						<FontAwesomeIcon
+							style={{ fontSize: "10px" }}
+							icon={faChevronRight}
+						/>
 					</div>
 				</div>
 			</div>
