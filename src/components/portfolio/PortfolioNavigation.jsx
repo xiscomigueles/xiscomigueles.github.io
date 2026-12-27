@@ -1,11 +1,13 @@
 import { useContext, useState } from "react";
 import LanguageContext from "../../LanguageContext";
 import PORTFOLIO_COPY from "../../data/portfolioCopy";
+import translations from "../../data/translations";
 
 const PortfolioNavigation = () => {
 	const { language, setLanguage } = useContext(LanguageContext);
 	const [menuOpen, setMenuOpen] = useState(false);
 	const copy = PORTFOLIO_COPY[language];
+	const info = translations[language];
 	const links = [
 		["inicio", copy.home],
 		["sobre-mi", copy.about],
@@ -21,9 +23,13 @@ const PortfolioNavigation = () => {
 				<a
 					className="portfolio-brand"
 					href="#inicio"
+					aria-label={info.main.name}
 					onClick={() => setMenuOpen(false)}
 				>
-					Francisco Migueles<span>.</span>
+					<img src={info.main.logo} alt="" />
+					<span className="portfolio-brand-name">
+						Francisco Migueles<span>.</span>
+					</span>
 				</a>
 				<button
 					className="portfolio-menu-button"

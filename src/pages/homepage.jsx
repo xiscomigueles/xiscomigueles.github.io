@@ -33,7 +33,7 @@ const Homepage = () => {
 				<div className="content-wrapper portfolio-layout">
 					<ProfileSidebar info={info} />
 					<main className="portfolio-main">
-						<PortfolioHero info={info} experienceCount={experience.length} />
+						<PortfolioHero info={info} />
 						<AboutSection info={info} />
 						<ExperienceSection experiences={experience} />
 						<ProjectsSection projects={info.projects} />

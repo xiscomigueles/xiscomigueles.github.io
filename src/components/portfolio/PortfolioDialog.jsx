@@ -32,15 +32,12 @@ const PortfolioDialog = ({
 			);
 			if (!focusable?.length) return;
 
-			const first = focusable[0];
-			const last = focusable[focusable.length - 1];
-			if (event.shiftKey && document.activeElement === first) {
-				event.preventDefault();
-				last.focus();
-			} else if (!event.shiftKey && document.activeElement === last) {
-				event.preventDefault();
-				first.focus();
-			}
+			const activeIndex = Array.from(focusable).indexOf(document.activeElement);
+			const nextIndex = event.shiftKey
+				? (activeIndex - 1 + focusable.length) % focusable.length
+				: (activeIndex + 1) % focusable.length;
+			event.preventDefault();
+			focusable[nextIndex].focus();
 		};
 
 		document.addEventListener("keydown", handleKeyDown);

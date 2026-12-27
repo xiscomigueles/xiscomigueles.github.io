@@ -13,7 +13,7 @@ const PORTFOLIO_COPY = {
 		profile: "Perfil profesional",
 		role: "Ingeniero de Software · Desarrollador Full-Stack",
 		intro: "Hola, soy",
-		stats: ["Etapas profesionales", "Proyectos", "Cursos"],
+		stats: ["Años de experiencia", "Proyectos personales", "Formaciones"],
 		experienceEyebrow: "Trayectoria profesional",
 		experienceIntro:
 			"Un recorrido por los equipos y proyectos en los que he trabajado. Abre cada etapa para consultar responsabilidades, tecnologías y contexto.",
@@ -56,7 +56,7 @@ const PORTFOLIO_COPY = {
 		profile: "Professional profile",
 		role: "Software Engineer · Full-Stack Developer",
 		intro: "Hello, I'm",
-		stats: ["Professional roles", "Projects", "Courses"],
+		stats: ["Years of experience", "Personal projects", "Qualifications"],
 		experienceEyebrow: "Career",
 		experienceIntro:
 			"A look at the teams and projects I've worked with. Open each role for responsibilities, technologies, and more context.",

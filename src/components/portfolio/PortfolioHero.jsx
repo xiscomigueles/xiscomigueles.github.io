@@ -2,7 +2,7 @@ import { useContext } from "react";
 import LanguageContext from "../../LanguageContext";
 import PORTFOLIO_COPY from "../../data/portfolioCopy";
 
-const PortfolioHero = ({ info, experienceCount }) => {
+const PortfolioHero = ({ info }) => {
 	const { language } = useContext(LanguageContext);
 	const copy = PORTFOLIO_COPY[language];
 
@@ -16,10 +16,16 @@ const PortfolioHero = ({ info, experienceCount }) => {
 			<p>{info.homepage.description}</p>
 			<div className="portfolio-stats">
 				{[
-					[experienceCount, copy.stats[0]],
-					[info.projects.length, copy.stats[1]],
-					[info.courses.length, copy.stats[2]],
-				].map(([value, label]) => (
+					{ value: 4, label: copy.stats[0] },
+					{ value: info.projects.length, label: copy.stats[1] },
+					{
+						value:
+							info.studies.length +
+							info.other_studies.length +
+							info.courses.length,
+						label: copy.stats[2],
+					},
+				].map(({ value, label }) => (
 					<div key={label}>
 						<strong>{value}</strong>
 						<span>{label}</span>

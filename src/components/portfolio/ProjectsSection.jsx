@@ -1,6 +1,35 @@
-import { useContext } from "react";
+import { useContext, useState } from "react";
 import LanguageContext from "../../LanguageContext";
 import PORTFOLIO_COPY from "../../data/portfolioCopy";
+
+const getProjectMark = (title) =>
+	title
+		.split(/\s+/)
+		.map((word) => word[0])
+		.join("")
+		.slice(0, 2);
+
+const ProjectLogo = ({ project }) => {
+	const [failed, setFailed] = useState(false);
+
+	if (failed || !project.logo) {
+		return (
+			<span className="portfolio-project-fallback" aria-hidden="true">
+				{getProjectMark(project.title)}
+			</span>
+		);
+	}
+
+	return (
+		<img
+			className="portfolio-project-logo"
+			src={project.logo}
+			alt=""
+			aria-hidden="true"
+			onError={() => setFailed(true)}
+		/>
+	);
+};
 
 const projectTechnologies = {
 	es: {
@@ -27,13 +56,6 @@ const projectTechnologies = {
 	},
 };
 
-const getProjectMark = (title) =>
-	title
-		.split(/\s+/)
-		.map((word) => word[0])
-		.join("")
-		.slice(0, 2);
-
 const ProjectsSection = ({ projects }) => {
 	const { language } = useContext(LanguageContext);
 	const copy = PORTFOLIO_COPY[language];
@@ -48,9 +70,7 @@ const ProjectsSection = ({ projects }) => {
 					<article className="portfolio-project-card" key={project.title}>
 						<div className="portfolio-project-top">
 							<span>{String(index + 1).padStart(2, "0")}</span>
-							<span className="portfolio-project-mark">
-								{getProjectMark(project.title)}
-							</span>
+							<ProjectLogo project={project} />
 						</div>
 						<h3>{project.title}</h3>
 						<p>{project.description}</p>
