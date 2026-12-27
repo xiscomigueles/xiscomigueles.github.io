@@ -8,16 +8,25 @@ const ProfileSidebar = ({ info }) => {
 
 	return (
 		<aside className="portfolio-sidebar">
-			<img
-				className="portfolio-avatar"
-				src="/assets/images/FotosMigueles/GraduacionImagen.jpg"
-				alt=""
-			/>
+			<div className="portfolio-avatar-frame">
+				<img
+					className="portfolio-avatar"
+					src={info.main.logo}
+					alt=""
+				/>
+			</div>
 			<h1>{info.main.name}</h1>
 			<p className="portfolio-role">{copy.role}</p>
+			<p className="portfolio-status">
+				<span aria-hidden="true" />
+				{copy.employmentStatus}
+			</p>
 			<div className="portfolio-sidebar-links">
 				<a href={info.socials.github} target="_blank" rel="noreferrer">
 					{copy.github} ↗
+				</a>
+				<a href={info.socials.github_uni} target="_blank" rel="noreferrer">
+					{copy.universityGithub} ↗
 				</a>
 				<a href={info.socials.linkedin} target="_blank" rel="noreferrer">
 					{copy.linkedin} ↗

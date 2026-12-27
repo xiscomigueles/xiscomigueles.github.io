@@ -1,5 +1,4 @@
-import { useContext } from "react";
-import { Helmet } from "react-helmet";
+import { useContext, useEffect } from "react";
 
 import LanguageContext from "../LanguageContext";
 import translations from "../data/translations";
@@ -20,13 +19,15 @@ const Homepage = () => {
 	const info = translations[language];
 	const experience = info.articles.list;
 
+	useEffect(() => {
+		document.title = info.main.title;
+		document.documentElement.lang = language;
+		const description = document.querySelector('meta[name="description"]');
+		if (description) description.content = info.homepage.description;
+	}, [info, language]);
+
 	return (
 		<>
-			<Helmet>
-				<html lang={language} />
-				<title>{info.main.title}</title>
-				<meta name="description" content={info.homepage.description} />
-			</Helmet>
 			<div className="page-content portfolio-page">
 				<PortfolioNavigation />
 				<div className="content-wrapper portfolio-layout">

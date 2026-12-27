@@ -5,7 +5,6 @@ import ReactGA from "react-ga4";
 import Homepage from "./pages/homepage";
 
 import { TRACKING_ID } from "./data/tracking";
-import "./app.css";
 
 import LanguageContext from "./LanguageContext";
 

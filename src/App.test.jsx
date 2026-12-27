@@ -1,4 +1,4 @@
-import { fireEvent, render, screen } from "@testing-library/react";
+import { fireEvent, render, screen, within } from "@testing-library/react";
 import { MemoryRouter } from "react-router-dom";
 import { beforeEach, describe, expect, it } from "vitest";
 import App from "./App.jsx";
@@ -18,6 +18,11 @@ describe("Portfolio", () => {
 	it("renders the Spanish single-page navigation and all main sections", () => {
 		renderApp();
 
+		expect(screen.getByText("Trabajando")).toBeInTheDocument();
+		expect(screen.getByRole("complementary").querySelector("img")).toHaveAttribute(
+			"src",
+			"/assets/logos/FotitoGibli.png",
+		);
 		expect(screen.getByRole("navigation", { name: "Navegación principal" })).toBeInTheDocument();
 		expect(screen.getByRole("link", { name: "Experiencia" })).toHaveAttribute(
 			"href",
@@ -26,6 +31,23 @@ describe("Portfolio", () => {
 		expect(screen.getByRole("heading", { name: "Sobre mí" })).toBeInTheDocument();
 		expect(screen.getByRole("heading", { name: "Proyectos" })).toBeInTheDocument();
 		expect(screen.getByRole("heading", { name: "Formación" })).toBeInTheDocument();
+	});
+
+	it("previews course certificates inside an accessible dialog", () => {
+		renderApp();
+		fireEvent.click(
+			screen.getAllByRole("button", { name: "Ver certificado ↗" })[0],
+		);
+
+		expect(
+			screen.getByRole("dialog", { name: /Certificado: Patrones de diseño SOLID/ }),
+		).toBeInTheDocument();
+		expect(
+			screen.getByRole("img", { name: "Certificado: Patrones de diseño SOLID" }),
+		).toBeInTheDocument();
+
+		fireEvent.click(screen.getByRole("button", { name: "Cerrar" }));
+		expect(screen.queryByRole("dialog")).not.toBeInTheDocument();
 	});
 
 	it("opens the complete experience details in an accessible dialog and closes with Escape", () => {
@@ -40,6 +62,16 @@ describe("Portfolio", () => {
 		expect(dialog).toHaveTextContent("Proyecto Vacunas (SAS)");
 		expect(dialog).toHaveTextContent("Proyecto Mapfre");
 		expect(dialog).toHaveTextContent("Chain of Responsibility");
+
+		const closeButton = within(dialog).getByRole("button", { name: "Cerrar" });
+		const companyLink = within(dialog).getByRole("link", {
+			name: "Perfil de la empresa ↗",
+		});
+		expect(closeButton).toHaveFocus();
+		fireEvent.keyDown(document, { key: "Tab", shiftKey: true });
+		expect(companyLink).toHaveFocus();
+		fireEvent.keyDown(document, { key: "Tab" });
+		expect(closeButton).toHaveFocus();
 
 		fireEvent.keyDown(document, { key: "Escape" });
 		expect(screen.queryByRole("dialog")).not.toBeInTheDocument();
