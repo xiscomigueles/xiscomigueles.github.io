@@ -69,7 +69,7 @@ const Contact = () => {
 					</div>
 					<div className="cv-viewer">
 						<iframe
-							src={language === "es" ? "./CV/CV_FranciscoJMigueles_ES.pdf" : "./CV/CV_FranciscoJMigueles_EN.pdf"}
+							src={language === "es" ? "/assets/documents/cv/CV_FranciscoJMigueles_ES.pdf" : "/assets/documents/cv/CV_FranciscoJMigueles_EN.pdf"}
 							width="100%"
 							height="600px"
 							style={{
