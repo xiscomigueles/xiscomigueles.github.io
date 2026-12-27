@@ -79,7 +79,7 @@ const About = () => {
 								<div className="about-image-container">
 									<div className="about-image-wrapper">
 										<img
-											src="./FotosMigueles/GraduacionImagen.jpg"
+											src="/assets/images/FotosMigueles/GraduacionImagen.jpg"
 											alt="about"
 											className="about-image"
 										/>

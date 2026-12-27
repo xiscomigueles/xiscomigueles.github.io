@@ -26,7 +26,7 @@ const INFO = {
 		title: "Francisco Javier Migueles - Portfolio",
 		name: "Francisco Javier Migueles Dominguez",
 		email: "miguelesdominguez@gmail.com",
-		logo: "/FotitoGibli.png",
+		logo: "/assets/logos/FotitoGibli.png",
 	},
 
 	socials: {
@@ -53,13 +53,13 @@ const INFO = {
 			title: "Oracle Certified Professional: Java SE 21",
 			institution: "Oracle University",
 			timeframe: "In progress...",
-			logo: "../Oracle.png",
+			logo: "/assets/logos/Oracle.png",
 		},
 		{
 			title: "Software Engineering - Computer Engineering",
 			institution: "University of Seville",
 			timeframe: "September 2019 - July 2023",
-			logo: "../logo_us.png",
+			logo: "/assets/logos/logo_us.png",
 		},
 	],
 	other_studies: [
@@ -67,13 +67,13 @@ const INFO = {
 			title: "English Level B1",
 			institution: "Cambridge",
 			timeframe: "July 2018",
-			logo: "../cambridge.png",
+			logo: "/assets/logos/cambridge.png",
 		},
 		{
 			title: "Driver’s License B",
 			institution: "DGT",
 			timeframe: "March 2023",
-			logo: "../dgt.png",
+			logo: "/assets/logos/dgt.png",
 		},
 	],
 
@@ -96,7 +96,7 @@ const INFO = {
 			title: "FoodCheck",
 			description:
 				"FoodCheck is a PWA that allows users to filter and compare food products according to their preferences, diets, and intolerances. Collaborative project developed in Python with Django.",
-			logo: "./foodcheck.png",
+			logo: "/assets/logos/foodcheck.png",
 			linkText: "View on GitHub",
 			link: "https://github.com/ispp-FoodCheck/FoodCheck",
 		},
@@ -113,7 +113,7 @@ const INFO = {
 			title: "Project REMORY",
 			description:
 				"Group project for requirements elicitation for a consultancy, where both a System Analysis and a System Requirements Specification were developed using UML modeling, interviews, and other techniques.",
-			logo: "./logo_us.png",
+			logo: "/assets/logos/logo_us.png",
 			linkText: "View on GitHub",
 			link: "https://github.com/TheNeoStormZ/super-REMORY",
 		},
@@ -139,7 +139,7 @@ const INFO = {
 			title: "Feria CBD",
 			description:
 				"Project for the Database Complement course in the Software Engineering degree. A web application was developed to search for and locate booths at the Seville Fair. Collaborative project developed in Python with Django and MongoDB.",
-			logo: "./MongoDB.png",
+			logo: "/assets/logos/MongoDB.png",
 			linkText: "View on GitHub",
 			link: "https://github.com/DiegoRuizGil/Feria_CBD",
 		},
@@ -147,7 +147,7 @@ const INFO = {
 			title: "Gus Gus",
 			description:
 				"Development of a 2D video game as the final degree project, implemented in Unity with C# and built for desktop. The game is based on randomly generated mazes where the player must complete levels while facing enemies in the shortest time possible.",
-			logo: "./gusgus.png",
+			logo: "/assets/logos/gusgus.png",
 			linkText: "View on GitHub",
 			link: "https://github.com/TFG-Framigdom/GusGus",
 		},
@@ -155,7 +155,7 @@ const INFO = {
 			title: "Let me in Piss",
 			description:
 				"2D video game developed during Málaga Jam 2024 with the theme 'Make me laugh.' The game consists of reaching a destination by overcoming a series of humorous mini-games along the way. Collaborative project created in Unity with C#.",
-			logo: "./itchio.png",
+			logo: "/assets/logos/itchio.png",
 			linkText: "View on Itchio",
 			link: "https://diegorg64.itch.io/let-me-in-piss",
 		},
@@ -163,7 +163,7 @@ const INFO = {
 			title: "Static",
 			description:
 				"2D video game developed during the October Jam 2025, featuring a horror theme based on the concept “TV static.” It's a walking simulator where the player explores a mysterious house to uncover what really happened. A collaborative project created in Godot using GDScript.",
-			logo: "./itchio.png",
+			logo: "/assets/logos/itchio.png",
 			linkText: "View en Itchio",
 			link: "https://xiscomigueles.itch.io/staticjam",
 		}
@@ -172,19 +172,19 @@ const INFO = {
 		title: "Completed Courses",
 	},
 	courses: [
-		{ name: "SOLID Design Patterns", diploma: "./diplomas/SOLID.png" },
-		{ name: "Docker Containers", diploma: "./diplomas/Docker.png" },
-		{ name: "Jakarta EE", diploma: "./diplomas/JakartaEE.png" },
-		{ name: "Helm", diploma: "./diplomas/Helm.png" },
-		{ name: "Istio", diploma: "./diplomas/Istio.png" },
-		{ name: "Kubernetes", diploma: "./diplomas/Kubernetes.png" },
+		{ name: "SOLID Design Patterns", diploma: "/assets/documents/diplomas/SOLID.png" },
+		{ name: "Docker Containers", diploma: "/assets/documents/diplomas/Docker.png" },
+		{ name: "Jakarta EE", diploma: "/assets/documents/diplomas/JakartaEE.png" },
+		{ name: "Helm", diploma: "/assets/documents/diplomas/Helm.png" },
+		{ name: "Istio", diploma: "/assets/documents/diplomas/Istio.png" },
+		{ name: "Kubernetes", diploma: "/assets/documents/diplomas/Kubernetes.png" },
 	],
 	articles: {
 		title: "Professional Experience",
 		readButton: "Read More",
 		list: [
 			{
-				logo: "../grupoSolutia.png",
+				logo: "/assets/logos/grupoSolutia.png",
 				companyLink: "https://www.linkedin.com/company/solutia-innovaworld-technologies/",
 				date: "11/09/2023 - Present",
 				title: "Full-Stack Developer - Grupo Solutia",
@@ -271,7 +271,7 @@ const INFO = {
 				),
 			},
 			{
-				logo: "../nttdata.png",
+				logo: "/assets/logos/nttdata.png",
 				companyLink: "https://www.linkedin.com/company/nttdata/",
 				date: "03/02/2023 - 07/01/2023",
 				title: "Intern Developer - NTT DATA",
