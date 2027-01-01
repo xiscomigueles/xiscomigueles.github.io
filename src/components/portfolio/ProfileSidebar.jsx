@@ -25,9 +25,6 @@ const ProfileSidebar = ({ info }) => {
 				<a href={info.socials.github} target="_blank" rel="noreferrer">
 					{copy.github} ↗
 				</a>
-				<a href={info.socials.github_uni} target="_blank" rel="noreferrer">
-					{copy.universityGithub} ↗
-				</a>
 				<a href={info.socials.linkedin} target="_blank" rel="noreferrer">
 					{copy.linkedin} ↗
 				</a>

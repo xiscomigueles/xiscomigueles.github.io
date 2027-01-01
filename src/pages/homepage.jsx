@@ -38,7 +38,7 @@ const Homepage = () => {
 						<ExperienceSection experiences={experience} />
 						<ProjectsSection projects={info.projects} />
 						<EducationSection info={info} />
-						<ContactSection info={info} />
+						<ContactSection />
 						<PortfolioFooter name={info.main.name} />
 					</main>
 				</div>

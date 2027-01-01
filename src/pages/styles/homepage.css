@@ -530,11 +530,6 @@
 	text-decoration: none;
 }
 
-.portfolio-contact-actions a.portfolio-contact-primary {
-	border-color: var(--portfolio-accent);
-	background: var(--portfolio-accent);
-}
-
 .portfolio-footer {
 	padding: 10px 0 22px;
 	color: var(--portfolio-muted);
