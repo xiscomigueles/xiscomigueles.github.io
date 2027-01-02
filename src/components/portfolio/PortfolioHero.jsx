@@ -13,7 +13,9 @@ const PortfolioHero = ({ info }) => {
 				{copy.intro} {info.main.name.split(" ")[0]}.
 				<span>{info.homepage.title}</span>
 			</h2>
-			<p>{info.homepage.description}</p>
+			{info.homepage.description.split(/\n\n+/).map((paragraph) => (
+				<p key={paragraph}>{paragraph}</p>
+			))}
 			<div className="portfolio-stats">
 				{[
 					{ value: 4, label: copy.stats[0] },

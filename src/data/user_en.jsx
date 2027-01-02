@@ -37,9 +37,9 @@ const INFO = {
 	},
 
 	homepage: {
-		title: "Software Engineer and Full-Stack Web Developer, specialized in Java.",
+		title: "Software Engineer | Java & Full-Stack Developer",
 		description:
-			"I'm a software engineer with solid experience as a backend developer in Java and frontend developer with Node.js. Additionally, I have knowledge of technologies such as TypeScript, SQL, PL/SQL, Docker containers, Unity (C#), Godot, and Python, among others. I'm highly motivated to keep learning, follow best development practices, take on new challenges, and I'm especially passionate about the video game industry.",
+			"Software developer specializing in Java, with strong knowledge of Angular and Python, and experience in TypeScript, JavaScript, Node.js, SQL, JSF, and Docker.\n\nI have knowledge of software architecture, design patterns, DDD, and microservices, along with experience in agile methodologies and integrating agentic AI through skills and automations.\n\nI am known for solving problems, proposing innovative solutions, and working well in teams, with a commitment to best practices, code quality, and continuous learning.",
 	},
 
 	about: {

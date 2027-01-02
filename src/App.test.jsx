@@ -33,6 +33,18 @@ describe("Portfolio", () => {
 		expect(screen.getByRole("heading", { name: "Formación" })).toBeInTheDocument();
 	});
 
+	it("shows the updated Spanish profile headline and copy as three paragraphs", () => {
+		renderApp();
+
+		expect(
+			screen.getByText("Ingeniero de Software | Java & Full-Stack Developer"),
+		).toBeInTheDocument();
+		expect(
+			screen.getByText(/integración de IA agéntica mediante skills y automatizaciones/),
+		).toBeInTheDocument();
+		expect(document.querySelectorAll(".portfolio-hero > p")).toHaveLength(3);
+	});
+
 	it("shows six featured projects and opens all projects in an accessible dialog", () => {
 		renderApp();
 

@@ -38,9 +38,9 @@ const INFO = {
 	},
 
 	homepage: {
-		title: "Ingeniero de Software y desarrollador web full-stack, especializado en Java.",
+		title: "Ingeniero de Software | Java & Full-Stack Developer",
 		description:
-			"Soy ingeniero de software, cuento con una sólida experiencia como desarrollador backend en Java y como desarrollador frontend con Node.js. Además, tengo conocimientos en tecnologías como TypeScript, SQL, PL/SQL, contenedores Docker, Unity (C#), Godot, y Python, entre otras. Me motiva aprender constantemente, seguir buenas prácticas de desarrollo, asumir nuevos retos y, especialmente, me apasiona la industria de los videojuegos.",
+			"Desarrollador de software especializado en Java, con sólidos conocimientos en Angular y Python, y experiencia en TypeScript, JavaScript, Node.js, SQL, JSF y Docker.\n\nCuento con conocimientos en arquitectura de software, patrones de diseño, DDD y microservicios, además de experiencia en metodologías ágiles e integración de IA agéntica mediante skills y automatizaciones.\n\nMe caracterizo por mi capacidad para resolver problemas, proponer soluciones innovadoras y trabajar en equipo, siempre apostando por las buenas prácticas, la calidad del código y el aprendizaje continuo.",
 	},
 
 	about: {
