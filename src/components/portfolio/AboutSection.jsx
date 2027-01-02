@@ -11,8 +11,8 @@ const AboutSection = ({ info }) => {
 			<div className="portfolio-kicker">{copy.profile}</div>
 			<h2>{copy.about}</h2>
 			<div className="portfolio-section-intro">
-				{info.about.description.split("\n").map((paragraph, index) => (
-					<p key={index}>{paragraph.trim()}</p>
+				{info.about.description.split(/\n\n+/).map((paragraph) => (
+					<p key={paragraph}>{paragraph.trim()}</p>
 				))}
 			</div>
 		</section>

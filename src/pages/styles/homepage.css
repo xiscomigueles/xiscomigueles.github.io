@@ -24,6 +24,20 @@
 	outline-offset: 3px;
 }
 
+.portfolio-page button {
+	transition:
+		color 160ms ease,
+		background-color 160ms ease,
+		border-color 160ms ease,
+		box-shadow 160ms ease,
+		transform 160ms ease;
+}
+
+.portfolio-page button:hover:not(:disabled) {
+	transform: translateY(-2px);
+	box-shadow: 0 5px 14px #17243a1c;
+}
+
 .visually-hidden {
 	position: absolute;
 	width: 1px;
@@ -392,6 +406,12 @@
 	cursor: pointer;
 }
 
+.portfolio-text-button:hover,
+.portfolio-certificate-button:hover {
+	background: var(--portfolio-pale);
+	color: #354fae;
+}
+
 .portfolio-project-grid {
 	display: grid;
 	grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -529,6 +549,12 @@
 	font-size: 13px;
 	font-weight: 800;
 	cursor: pointer;
+	transition: background 160ms ease, transform 160ms ease;
+}
+
+.portfolio-projects-all:hover {
+	transform: translateY(-1px);
+	background: #3b56bd;
 }
 
 .projects-dialog {
@@ -707,6 +733,11 @@
 	color: var(--portfolio-ink);
 	font-size: 24px;
 	cursor: pointer;
+}
+
+.portfolio-dialog-close:hover {
+	background: var(--portfolio-pale);
+	color: var(--portfolio-accent);
 }
 
 .experience-dialog-content {

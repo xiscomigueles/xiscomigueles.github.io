@@ -33,7 +33,7 @@ describe("Portfolio", () => {
 		expect(screen.getByRole("heading", { name: "Formación" })).toBeInTheDocument();
 	});
 
-	it("shows the updated Spanish profile headline and copy as three paragraphs", () => {
+	it("shows the updated Spanish profile headline and copy as two paragraphs", () => {
 		renderApp();
 
 		expect(
@@ -42,7 +42,11 @@ describe("Portfolio", () => {
 		expect(
 			screen.getByText(/integración de IA agéntica mediante skills y automatizaciones/),
 		).toBeInTheDocument();
-		expect(document.querySelectorAll(".portfolio-hero > p")).toHaveLength(3);
+		expect(document.querySelectorAll(".portfolio-hero > p")).toHaveLength(2);
+		expect(
+			screen.getByText(/proyectos personales, colaboraciones de código abierto en GitHub/),
+		).toBeInTheDocument();
+		expect(document.querySelectorAll("#sobre-mi .portfolio-section-intro > p")).toHaveLength(3);
 	});
 
 	it("shows six featured projects and opens all projects in an accessible dialog", () => {

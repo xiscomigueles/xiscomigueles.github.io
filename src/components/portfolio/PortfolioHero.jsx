@@ -10,7 +10,6 @@ const PortfolioHero = ({ info }) => {
 		<section className="portfolio-panel portfolio-hero" id="inicio">
 			<div className="portfolio-kicker">{copy.profile}</div>
 			<h2>
-				{copy.intro} {info.main.name.split(" ")[0]}.
 				<span>{info.homepage.title}</span>
 			</h2>
 			{info.homepage.description.split(/\n\n+/).map((paragraph) => (

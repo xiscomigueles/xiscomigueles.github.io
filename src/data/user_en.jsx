@@ -39,13 +39,13 @@ const INFO = {
 	homepage: {
 		title: "Software Engineer | Java & Full-Stack Developer",
 		description:
-			"Software developer specializing in Java, with strong knowledge of Angular and Python, and experience in TypeScript, JavaScript, Node.js, SQL, JSF, and Docker.\n\nI have knowledge of software architecture, design patterns, DDD, and microservices, along with experience in agile methodologies and integrating agentic AI through skills and automations.\n\nI am known for solving problems, proposing innovative solutions, and working well in teams, with a commitment to best practices, code quality, and continuous learning.",
+			"Software developer specializing in Java, with strong knowledge of Angular and Python, and experience in TypeScript, JavaScript, Node.js, SQL, JSF, and Docker. I have knowledge of software architecture, design patterns, DDD, and microservices, along with experience in agile methodologies and integrating agentic AI through skills and automations.\n\nI am known for solving problems, proposing innovative solutions, and working well in teams, with a commitment to best practices, code quality, and continuous learning.",
 	},
 
 	about: {
 		title: "Francisco Javier Migueles - Code geek with a gamer’s soul.",
 		description:
-			"Throughout my academic and professional career, I have participated in various projects, including open-source repositories on GitHub and internal developments for the Andalusian Health Service (SAS) and Mapfre. These experiences have allowed me to strengthen my expertise in Java and gain advanced knowledge in TypeScript, Node.js, SQL, JSF, and Docker, among other technologies.\n I have often worked on multiple projects simultaneously, tackling diverse technical challenges that enhanced my problem-solving skills, time management, and ability to perform under pressure. I have solid experience in software design and architecture, as well as in design patterns, DDD, microservices, and agile methodologies such as Scrum and Kanban. I'm passionate about continuous learning and the application of best development practices. \n In addition, I enjoy creating mini-games for game jams and aspire to publish my own video games on Steam in the future."
+			"Throughout my career, I have contributed to personal projects, open-source collaborations on GitHub, and professional software development, gaining experience and a broad perspective on software engineering.\n\nI enjoy tackling technical challenges, solving problems, and exploring new ways to build software. I am especially interested in software architecture, microservices, and applying artificial intelligence through agentic tools and automations.\n\nOutside of work, I am passionate about game development. I enjoy taking part in game jams and creating small projects, with the goal of publishing my own games on Steam someday.",
 	},
 
 	studies: [

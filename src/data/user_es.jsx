@@ -40,14 +40,14 @@ const INFO = {
 	homepage: {
 		title: "Ingeniero de Software | Java & Full-Stack Developer",
 		description:
-			"Desarrollador de software especializado en Java, con sólidos conocimientos en Angular y Python, y experiencia en TypeScript, JavaScript, Node.js, SQL, JSF y Docker.\n\nCuento con conocimientos en arquitectura de software, patrones de diseño, DDD y microservicios, además de experiencia en metodologías ágiles e integración de IA agéntica mediante skills y automatizaciones.\n\nMe caracterizo por mi capacidad para resolver problemas, proponer soluciones innovadoras y trabajar en equipo, siempre apostando por las buenas prácticas, la calidad del código y el aprendizaje continuo.",
+			"Desarrollador de software especializado en Java, con sólidos conocimientos en Angular y Python, y experiencia en TypeScript, JavaScript, Node.js, SQL, JSF y Docker. Cuento con conocimientos en arquitectura de software, patrones de diseño, DDD y microservicios, además de experiencia en metodologías ágiles e integración de IA agéntica mediante skills y automatizaciones.\n\nMe caracterizo por mi capacidad para resolver problemas, proponer soluciones innovadoras y trabajar en equipo, siempre apostando por las buenas prácticas, la calidad del código y el aprendizaje continuo.",
 	},
 
 	about: {
 		title: "Francisco Javier Migueles - Friki del código con alma de gamer.",
 		description:
-		    "A lo largo de mi carrera académica y profesional he participado en proyectos tanto personales, incluidos repositorios de código abierto en GitHub, como desarrollos internos para el Sistema Andaluz de Salud (SAS) y Mapfre. Estas experiencias me han permitido consolidar mi dominio de Java y adquirir un conocimiento avanzado en TypeScript, Node.js, SQL, JSF y Docker, entre otras tecnologías.\n He trabajado simultáneamente en varios proyectos, afrontando distintos retos técnicos y fortaleciendo mis habilidades de resolución de problemas, gestión del tiempo y trabajo bajo presión. Cuento con experiencia en diseño y arquitectura de software, así como en patrones de diseño, DDD, microservicios y metodologías ágiles como Scrum y Kanban.\n Me apasiona el aprendizaje continuo y la aplicación de buenas prácticas en el desarrollo. Además, disfruto creando mini juegos en game jams y tengo el objetivo de publicar mis propios videojuegos en Steam en el futuro."
-		},
+			"A lo largo de mi trayectoria he participado en proyectos personales, colaboraciones de código abierto en GitHub y desarrollos profesionales, adquiriendo experiencia y una visión global de la ingeniería de software.\n\nMe gusta afrontar nuevos retos técnicos, resolver problemas y explorar nuevas formas de desarrollar software. Tengo especial interés en la arquitectura de software, los microservicios y la aplicación de inteligencia artificial mediante herramientas agénticas y automatizaciones.\n\nFuera del ámbito profesional, me apasiona el desarrollo de videojuegos. Disfruto participando en game jams y creando pequeños proyectos, con el objetivo de publicar mis propios juegos en Steam algún día.",
+	},
 
 	studies: [
 		{
