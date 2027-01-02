@@ -635,36 +635,6 @@
 	text-align: right;
 }
 
-.portfolio-course-grid .portfolio-certificate-button {
-	align-self: flex-start;
-	padding: 7px 10px;
-	border: 1px solid #dfe5ff;
-	border-radius: 7px;
-	background: var(--portfolio-pale);
-	color: #354fae;
-	font-size: 11px;
-	text-align: left;
-	transition:
-		background-color 160ms ease,
-		border-color 160ms ease;
-}
-
-.portfolio-course-grid .portfolio-certificate-button:focus-visible {
-	border-color: #bdc9ff;
-	background: #e2e7ff;
-	color: #2f469f;
-}
-
-.portfolio-course-grid .portfolio-certificate-button:hover {
-	border-color: #dfe5ff;
-	background: var(--portfolio-pale);
-	color: #354fae;
-}
-
-.portfolio-course-grid .portfolio-certificate-button:focus-visible {
-	outline: 2px solid var(--portfolio-accent);
-	outline-offset: 2px;
-}
 
 .portfolio-certificate-button {
 	align-self: center;
