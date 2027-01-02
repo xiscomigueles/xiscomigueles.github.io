@@ -581,16 +581,39 @@
 
 .portfolio-course-grid {
 	grid-template-columns: repeat(4, minmax(0, 1fr));
+	gap: 12px;
 }
 
 .portfolio-course-grid .portfolio-cert {
 	min-width: 0;
-	min-height: 100%;
+	min-height: 132px;
 	flex-direction: column;
 	align-items: flex-start;
 	justify-content: space-between;
-	gap: 8px;
-	padding: 12px;
+	gap: 14px;
+	padding: 15px;
+	border-color: #dfe5ff;
+	border-top: 3px solid var(--portfolio-accent);
+	border-radius: 12px;
+	background: linear-gradient(155deg, #fff 25%, #f7f8ff);
+	box-shadow: 0 3px 10px rgb(23 36 58 / 4%);
+	transition:
+		transform 160ms ease,
+		border-color 160ms ease,
+		box-shadow 160ms ease;
+}
+
+.portfolio-course-grid .portfolio-cert:hover {
+	transform: translateY(-2px);
+	border-color: #bdc9ff;
+	box-shadow: 0 8px 18px rgb(53 79 174 / 10%);
+}
+
+.portfolio-course-grid .portfolio-cert strong {
+	color: var(--portfolio-ink);
+	font-size: 13px;
+	font-weight: 750;
+	line-height: 1.5;
 }
 
 .portfolio-cert {
@@ -614,8 +637,28 @@
 
 .portfolio-course-grid .portfolio-certificate-button {
 	align-self: flex-start;
-	padding: 2px 0;
+	padding: 7px 10px;
+	border: 1px solid #dfe5ff;
+	border-radius: 7px;
+	background: var(--portfolio-pale);
+	color: #354fae;
+	font-size: 11px;
 	text-align: left;
+	transition:
+		background-color 160ms ease,
+		border-color 160ms ease;
+}
+
+.portfolio-course-grid .portfolio-certificate-button:hover,
+.portfolio-course-grid .portfolio-certificate-button:focus-visible {
+	border-color: #bdc9ff;
+	background: #e2e7ff;
+	color: #2f469f;
+}
+
+.portfolio-course-grid .portfolio-certificate-button:focus-visible {
+	outline: 2px solid var(--portfolio-accent);
+	outline-offset: 2px;
 }
 
 .portfolio-certificate-button {
@@ -1064,6 +1107,16 @@
 
 	.portfolio-dialog-header h2 {
 		overflow-wrap: anywhere;
+	}
+}
+
+@media (max-width: 420px) {
+	.portfolio-course-grid {
+		grid-template-columns: 1fr;
+	}
+
+	.portfolio-course-grid .portfolio-cert {
+		min-height: 112px;
 	}
 }
 
