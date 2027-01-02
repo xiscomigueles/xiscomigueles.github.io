@@ -649,11 +649,16 @@
 		border-color 160ms ease;
 }
 
-.portfolio-course-grid .portfolio-certificate-button:hover,
 .portfolio-course-grid .portfolio-certificate-button:focus-visible {
 	border-color: #bdc9ff;
 	background: #e2e7ff;
 	color: #2f469f;
+}
+
+.portfolio-course-grid .portfolio-certificate-button:hover {
+	border-color: #dfe5ff;
+	background: var(--portfolio-pale);
+	color: #354fae;
 }
 
 .portfolio-course-grid .portfolio-certificate-button:focus-visible {
