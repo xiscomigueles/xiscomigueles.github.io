@@ -184,6 +184,7 @@ const INFO = {
 		{ name: "Helm", diploma: "/assets/documents/diplomas/Helm.png" },
 		{ name: "Istio", diploma: "/assets/documents/diplomas/Istio.png" },
 		{ name: "Kubernetes", diploma: "/assets/documents/diplomas/Kubernetes.png" },
+		{ name: "Python PCAP: Certified Associate in Python Programming", diploma: "/assets/documents/diplomas/PCAP.png" },
 	],
 
 	
@@ -192,9 +193,104 @@ const INFO = {
 		readButton: "Mas infromación",
 		list: [
 			{
-				logo: "/assets/logos/grupoSolutia.png",
+				companyLink: "https://www.deloitte.com/",
+				date: "15/03/2026 - Actualidad",
+				title: "Desarrollador Full-Stack - Deloitte",
+				description:
+					"Incorporación a Deloitte en marzo de 2026, con formación especializada en Inteligencia Artificial, Python y Angular y participación desde julio en Getnet Platforms - Components Trade - Santander.",
+				keywords: [
+					"Deloitte",
+					"Getnet Platforms",
+					"Full-Stack",
+					"Angular",
+					"Microfrontends",
+					"Python",
+					"Pytalos",
+					"Automatización de pruebas",
+					"Inteligencia Artificial",
+					"Agentes de IA",
+					"Skills",
+					"Devin AI",
+					"APIs",
+					"Migraciones",
+					"Despliegues",
+				],
+				body: (
+					<React.Fragment>
+						<p>
+							Incorporación a <b>Deloitte</b> en marzo de 2026, comenzando con
+							formación especializada en <b>Inteligencia Artificial, Python y Angular</b>.
+							Desde julio de 2026, asignado al proyecto
+							<b> Getnet Platforms – Components Trade – Santander</b>, participando
+							en el desarrollo, evolución y automatización de soluciones empresariales
+							Full-Stack.
+						</p>
+
+						<h3>Automatización y calidad</h3>
+						<ul>
+							<li>
+								Desarrollo de automatizaciones de pruebas en <b>Python</b> mediante
+								el framework interno <b>Pytalos</b>.
+							</li>
+							<li>
+								Gestión y seguimiento de flujos de trabajo, mejorando su ejecución,
+								mantenimiento y eficiencia.
+							</li>
+						</ul>
+
+						<h3>Desarrollo Angular y microfrontends</h3>
+						<ul>
+							<li>
+								Implementación de nuevas funcionalidades en distintos
+								<b> microfrontends</b>, garantizando su integración y consistencia.
+							</li>
+							<li>
+								Evolución de una <b>librería compartida de Angular</b>,
+								incorporando funcionalidades y estandarización de estilos para
+								favorecer la reutilización entre equipos y aplicaciones.
+							</li>
+						</ul>
+
+						<h3>Inteligencia Artificial y productividad</h3>
+						<ul>
+							<li>
+								Integración de herramientas de <b>IA</b> en distintas fases del
+								desarrollo: análisis, implementación, testing y documentación.
+							</li>
+							<li>
+								Trabajo con diferentes modelos, agentes y skills, además de
+								<b> Devin AI Cloud y Devin AI Desktop</b>, optimizando los procesos
+								de ingeniería y la productividad.
+							</li>
+						</ul>
+
+						<h3>Migraciones, APIs y despliegues</h3>
+						<ul>
+							<li>
+								Colaboración en un proyecto de <b>migración de Salesforce a Angular</b>,
+								planificado en seis meses, participando en la adaptación de
+								funcionalidades y evolución de la arquitectura.
+							</li>
+							<li>
+								Apoyo en el desarrollo e integración de las <b>APIs necesarias</b>,
+								realizando tareas de revisión, validación y seguimiento de sus
+								despliegues entre entornos.
+							</li>
+						</ul>
+
+						<h3>Contribución e impacto</h3>
+						<p>
+							Contribuyo a la estabilidad y evolución de las plataformas mediante
+							automatización, reutilización de componentes, buenas prácticas
+							arquitectónicas e incorporación de nuevas tecnologías, fomentando
+							la mejora continua y la colaboración entre equipos.
+						</p>
+					</React.Fragment>
+				),
+			},
+			{
 				companyLink: "https://www.linkedin.com/company/solutia-innovaworld-technologies/",
-				date: "09/11/2023 - Actualidad",
+				date: "09/11/2023 - 14/03/2026",
 				title: "Desarrollador Full-Stack - Grupo Solutia",
 				description:
 					"Programador Full Stack con experiencia en SQL, Java y desarrollo front-end con Web Components (Lit + Vite), participando en proyectos para el SAS y Mapfre bajo metodologías ágiles.",
@@ -273,7 +369,6 @@ const INFO = {
 				),
 			},
 			{
-				logo: "/assets/logos/nttdata.png",
 				companyLink: "https://www.linkedin.com/company/nttdata/",
 				date: "02/03/2023 - 01/07/2023",
 				title: "Programador de Prácticas - NTT DATA",

@@ -11,7 +11,6 @@ const ExperienceDialog = ({ job, onClose, returnFocusRef }) => {
 		<PortfolioDialog
 			eyebrow={
 				<div className="portfolio-dialog-company-row">
-					{job.logo && <img className="portfolio-dialog-logo" src={job.logo} alt="" />}
 					{job.companyLink ? (
 						<a
 							className="portfolio-dialog-company"

@@ -579,6 +579,43 @@
 	gap: 9px;
 }
 
+.portfolio-course-grid {
+	grid-template-columns: repeat(4, minmax(0, 1fr));
+	gap: 12px;
+}
+
+.portfolio-course-grid .portfolio-cert {
+	min-width: 0;
+	min-height: 132px;
+	flex-direction: column;
+	align-items: flex-start;
+	justify-content: space-between;
+	gap: 14px;
+	padding: 15px;
+	border-color: #dfe5ff;
+	border-top: 3px solid var(--portfolio-accent);
+	border-radius: 12px;
+	background: linear-gradient(155deg, #fff 25%, #f7f8ff);
+	box-shadow: 0 3px 10px rgb(23 36 58 / 4%);
+	transition:
+		transform 160ms ease,
+		border-color 160ms ease,
+		box-shadow 160ms ease;
+}
+
+.portfolio-course-grid .portfolio-cert:hover {
+	transform: translateY(-2px);
+	border-color: #bdc9ff;
+	box-shadow: 0 8px 18px rgb(53 79 174 / 10%);
+}
+
+.portfolio-course-grid .portfolio-cert strong {
+	color: var(--portfolio-ink);
+	font-size: 13px;
+	font-weight: 750;
+	line-height: 1.5;
+}
+
 .portfolio-cert {
 	display: flex;
 	justify-content: space-between;
@@ -597,6 +634,7 @@
 	font-size: 12px;
 	text-align: right;
 }
+
 
 .portfolio-certificate-button {
 	align-self: center;
@@ -708,17 +746,6 @@
 	min-height: 38px;
 	align-items: center;
 	gap: 12px;
-}
-
-.portfolio-dialog-logo {
-	display: block;
-	width: 76px;
-	height: 50px;
-	padding: 4px;
-	border: 1px solid var(--portfolio-line);
-	border-radius: 6px;
-	background: white;
-	object-fit: contain;
 }
 
 .portfolio-dialog-close {
@@ -841,6 +868,10 @@
 }
 
 @media (max-width: 900px) {
+	.portfolio-course-grid {
+		grid-template-columns: repeat(3, minmax(0, 1fr));
+	}
+
 	.portfolio-header-inner {
 		min-height: 58px;
 		padding: 0 18px;
@@ -937,6 +968,10 @@
 }
 
 @media (max-width: 760px) {
+	.portfolio-course-grid {
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+	}
+
 	.portfolio-panel {
 		margin-bottom: 12px;
 		padding: 20px;
@@ -1024,6 +1059,10 @@
 		gap: 7px;
 	}
 
+	.portfolio-course-grid .portfolio-cert {
+		display: flex;
+	}
+
 	.portfolio-cert span {
 		text-align: left;
 	}
@@ -1043,6 +1082,16 @@
 
 	.portfolio-dialog-header h2 {
 		overflow-wrap: anywhere;
+	}
+}
+
+@media (max-width: 420px) {
+	.portfolio-course-grid {
+		grid-template-columns: 1fr;
+	}
+
+	.portfolio-course-grid .portfolio-cert {
+		min-height: 112px;
 	}
 }
 

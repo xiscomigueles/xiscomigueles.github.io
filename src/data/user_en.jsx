@@ -172,15 +172,111 @@ const INFO = {
 		{ name: "Helm", diploma: "/assets/documents/diplomas/Helm.png" },
 		{ name: "Istio", diploma: "/assets/documents/diplomas/Istio.png" },
 		{ name: "Kubernetes", diploma: "/assets/documents/diplomas/Kubernetes.png" },
+		{ name: "Python PCAP: Certified Associate in Python Programming", diploma: "/assets/documents/diplomas/PCAP.png" },
 	],
 	articles: {
 		title: "Professional Experience",
 		readButton: "Read More",
 		list: [
 			{
-				logo: "/assets/logos/grupoSolutia.png",
+				companyLink: "https://www.deloitte.com/",
+				date: "15/03/2026 - Present",
+				title: "Full-Stack Developer - Deloitte",
+				description:
+					"Joined Deloitte in March 2026, completing specialized training in Artificial Intelligence, Python, and Angular before joining Getnet Platforms - Components Trade - Santander in July.",
+				keywords: [
+					"Deloitte",
+					"Getnet Platforms",
+					"Full-Stack",
+					"Angular",
+					"Microfrontends",
+					"Python",
+					"Pytalos",
+					"Test Automation",
+					"Artificial Intelligence",
+					"AI Agents",
+					"Skills",
+					"Devin AI",
+					"APIs",
+					"Migrations",
+					"Deployments",
+				],
+				body: (
+					<React.Fragment>
+						<p>
+							I joined <b>Deloitte</b> in March 2026, starting with specialized
+							training in <b>Artificial Intelligence, Python, and Angular</b>.
+							Since July 2026, I have been assigned to the
+							<b> Getnet Platforms – Components Trade – Santander</b> project,
+							contributing to the development, evolution, and automation of
+							enterprise Full-Stack solutions.
+						</p>
+
+						<h3>Test Automation and Quality</h3>
+						<ul>
+							<li>
+								Development of test automation in <b>Python</b> using the
+								company&apos;s internal <b>Pytalos</b> framework.
+							</li>
+							<li>
+								Workflow tracking and management, improving execution,
+								maintenance, and efficiency.
+							</li>
+						</ul>
+
+						<h3>Angular Development and Microfrontends</h3>
+						<ul>
+							<li>
+								Implementation of new features across multiple
+								<b> microfrontends</b>, ensuring integration and consistency.
+							</li>
+							<li>
+								Evolution of a <b>shared Angular library</b>, incorporating new
+								functionality and style standardization to support reuse across
+								teams and applications.
+							</li>
+						</ul>
+
+						<h3>Artificial Intelligence and Productivity</h3>
+						<ul>
+							<li>
+								Integration of <b>AI tools</b> across multiple stages of
+								development: analysis, implementation, testing, and documentation.
+							</li>
+							<li>
+								Work with different models, agents, and skills, as well as
+								<b> Devin AI Cloud and Devin AI Desktop</b>, optimizing engineering
+								processes and productivity.
+							</li>
+						</ul>
+
+						<h3>Migration, APIs, and Deployments</h3>
+						<ul>
+							<li>
+								Collaboration on a <b>Salesforce-to-Angular migration</b> planned
+								for six months, contributing to feature adaptation and architecture
+								evolution.
+							</li>
+							<li>
+								Support for the development and integration of <b>required APIs</b>,
+								including review, validation, and monitoring of deployments across
+								different environments.
+							</li>
+						</ul>
+
+						<h3>Contribution and Impact</h3>
+						<p>
+							I contribute to platform stability and evolution through automation,
+							component reuse, strong architectural practices, and the adoption of
+							new technologies, encouraging continuous improvement and collaboration
+							across teams.
+						</p>
+					</React.Fragment>
+				),
+			},
+			{
 				companyLink: "https://www.linkedin.com/company/solutia-innovaworld-technologies/",
-				date: "11/09/2023 - Present",
+				date: "09/11/2023 - 14/03/2026",
 				title: "Full-Stack Developer - Grupo Solutia",
 				description:
 					"Full Stack Developer with experience in SQL, Java, and front-end development with Web Components (Lit + Vite). Contributed to SAS and Mapfre projects under agile methodologies.",
@@ -265,7 +361,6 @@ const INFO = {
 				),
 			},
 			{
-				logo: "/assets/logos/nttdata.png",
 				companyLink: "https://www.linkedin.com/company/nttdata/",
 				date: "03/02/2023 - 07/01/2023",
 				title: "Intern Developer - NTT DATA",
