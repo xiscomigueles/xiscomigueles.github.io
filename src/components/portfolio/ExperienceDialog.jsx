@@ -10,18 +10,21 @@ const ExperienceDialog = ({ job, onClose, returnFocusRef }) => {
 	return (
 		<PortfolioDialog
 			eyebrow={
-				job.companyLink ? (
-					<a
-						className="portfolio-dialog-company"
-						href={job.companyLink}
-						target="_blank"
-						rel="noreferrer"
-					>
-						{copy.companyProfile} ↗
-					</a>
-				) : (
-					copy.companyProfile
-				)
+				<div className="portfolio-dialog-company-row">
+					{job.logo && <img className="portfolio-dialog-logo" src={job.logo} alt="" />}
+					{job.companyLink ? (
+						<a
+							className="portfolio-dialog-company"
+							href={job.companyLink}
+							target="_blank"
+							rel="noreferrer"
+						>
+							{copy.companyProfile} ↗
+						</a>
+					) : (
+						copy.companyProfile
+					)}
+				</div>
 			}
 			title={job.title}
 			titleId="experience-dialog-title"

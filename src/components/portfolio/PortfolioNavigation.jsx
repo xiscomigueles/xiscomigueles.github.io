@@ -28,7 +28,7 @@ const PortfolioNavigation = () => {
 				>
 					<img src={info.main.logo} alt="" />
 					<span className="portfolio-brand-name">
-						Francisco Migueles<span>.</span>
+						Francisco Migueles
 					</span>
 				</a>
 				<button

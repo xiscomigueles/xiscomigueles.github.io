@@ -12,7 +12,7 @@ const ProfileSidebar = ({ info }) => {
 				<img
 					className="portfolio-avatar"
 					src="/assets/images/FotosMigueles/GraduacionImagen.jpg"
-					alt={language === "en" ? "Graduation portrait" : "Foto de graduación"}
+					alt={language === "en" ? "Portrait of Francisco" : "Foto de Francisco"}
 				/>
 			</div>
 			<h1>{info.main.name}</h1>
@@ -24,9 +24,6 @@ const ProfileSidebar = ({ info }) => {
 			<div className="portfolio-sidebar-links">
 				<a href={info.socials.github} target="_blank" rel="noreferrer">
 					{copy.github} ↗
-				</a>
-				<a href={info.socials.github_uni} target="_blank" rel="noreferrer">
-					{copy.universityGithub} ↗
 				</a>
 				<a href={info.socials.linkedin} target="_blank" rel="noreferrer">
 					{copy.linkedin} ↗

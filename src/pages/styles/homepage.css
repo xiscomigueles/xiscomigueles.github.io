@@ -24,6 +24,20 @@
 	outline-offset: 3px;
 }
 
+.portfolio-page button {
+	transition:
+		color 160ms ease,
+		background-color 160ms ease,
+		border-color 160ms ease,
+		box-shadow 160ms ease,
+		transform 160ms ease;
+}
+
+.portfolio-page button:hover:not(:disabled) {
+	transform: translateY(-2px);
+	box-shadow: 0 5px 14px #17243a1c;
+}
+
 .visually-hidden {
 	position: absolute;
 	width: 1px;
@@ -146,16 +160,18 @@
 	height: 76px;
 	place-items: center;
 	overflow: hidden;
+	padding: 3px;
 	border: 1px solid #dce4ff;
-	border-radius: 22px;
-	background: #e8edff;
+	border-radius: 0;
+	background: white;
+	box-shadow: 0 5px 14px #17243a16, 3px 3px 0 var(--portfolio-pale);
 }
 
 .portfolio-avatar {
 	display: block;
 	width: 100%;
 	height: 100%;
-	border-radius: 50%;
+	border-radius: 0;
 	object-fit: cover;
 }
 
@@ -214,6 +230,7 @@
 	display: block;
 	margin-top: 20px;
 	padding: 10px;
+	border: 1px solid var(--portfolio-ink);
 	border-radius: 8px;
 	background: var(--portfolio-ink);
 	color: white;
@@ -221,6 +238,17 @@
 	font-weight: 700;
 	text-align: center;
 	text-decoration: none;
+	transition:
+		background-color 220ms ease,
+		border-color 220ms ease;
+}
+
+.portfolio-side-contact:hover,
+.portfolio-side-contact:focus-visible,
+.portfolio-contact-actions a:hover,
+.portfolio-contact-actions a:focus-visible {
+	border-color: var(--portfolio-accent);
+	background-color: var(--portfolio-accent);
 }
 
 .portfolio-main {
@@ -367,8 +395,9 @@
 
 .portfolio-text-button {
 	margin-top: 11px;
-	padding: 0;
+	padding: 4px 6px;
 	border: 0;
+	border-radius: 5px;
 	background: none;
 	color: var(--portfolio-accent);
 	font: inherit;
@@ -377,83 +406,163 @@
 	cursor: pointer;
 }
 
+.portfolio-text-button:hover,
+.portfolio-certificate-button:hover {
+	background: var(--portfolio-pale);
+	color: #354fae;
+}
+
 .portfolio-project-grid {
 	display: grid;
 	grid-template-columns: repeat(2, minmax(0, 1fr));
-	gap: 12px;
+	gap: 16px;
 }
 
 .portfolio-project-card {
+	position: relative;
 	display: flex;
-	min-height: 225px;
+	min-height: 250px;
 	flex-direction: column;
-	padding: 18px;
+	padding: 20px;
 	border: 1px solid var(--portfolio-line);
-	border-radius: 10px;
+	border-top: 3px solid var(--portfolio-accent);
+	border-radius: 12px;
+	background: linear-gradient(160deg, white, #f8f9ff);
+	transition:
+		transform 160ms ease,
+		border-color 160ms ease,
+		box-shadow 160ms ease;
 }
 
 .portfolio-project-card:hover {
+	transform: translateY(-3px);
 	border-color: #b6c2ff;
-	box-shadow: 0 8px 24px #17243a0b;
+	box-shadow: 0 12px 28px #17243a12;
 }
 
 .portfolio-project-top {
 	display: flex;
 	align-items: center;
 	justify-content: space-between;
+	min-height: 46px;
+}
+
+.portfolio-project-top > span {
+	display: grid;
+	min-width: 40px;
+	height: 30px;
+	place-items: center;
+	padding: 0 8px;
+	border: 1px solid #d9e0ff;
+	border-radius: 6px;
+	background: var(--portfolio-pale);
 	color: var(--portfolio-accent);
-	font-size: 11px;
-	font-weight: 800;
+	font-size: 12px;
+	font-weight: 900;
+	letter-spacing: 0.08em;
 }
 
 .portfolio-project-logo {
 	display: block;
-	width: 38px;
-	height: 38px;
-	padding: 4px;
+	width: 46px;
+	height: 46px;
+	padding: 5px;
 	border: 1px solid var(--portfolio-line);
-	border-radius: 9px;
+	border-radius: 10px;
 	background: white;
 	object-fit: contain;
 }
 
 .portfolio-project-fallback {
 	display: grid;
-	width: 38px;
-	height: 38px;
+	width: 46px;
+	height: 46px;
 	place-items: center;
 	border: 1px solid #dce4ff;
-	border-radius: 9px;
+	border-radius: 10px;
 	background: var(--portfolio-pale);
 	color: var(--portfolio-accent);
-	font-size: 12px;
-	font-weight: 800;
+	font-size: 13px;
+	font-weight: 900;
 }
 
 .portfolio-project-card h3 {
-	margin: 15px 0 6px;
-	font-size: 17px;
+	margin: 16px 0 7px;
+	color: var(--portfolio-ink);
+	font-size: 19px;
+	letter-spacing: -0.02em;
 }
 
 .portfolio-project-card p {
 	flex: 1;
-	margin: 0 0 12px;
+	margin: 0 0 10px;
+	color: var(--portfolio-muted);
 	font-size: 13px;
 	line-height: 1.65;
 }
 
-.portfolio-tags,
+.portfolio-tags {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 6px;
+	margin-top: auto;
+	padding: 12px 0 2px;
+	border-top: 1px solid var(--portfolio-line);
+}
+
+.portfolio-tags span {
+	padding: 5px 8px;
+	border: 1px solid #dfe5ff;
+	border-radius: 5px;
+	background: var(--portfolio-pale);
+	color: #354fae;
+	font-size: 11px;
+	font-weight: 750;
+	line-height: 1.25;
+}
+
 .portfolio-private-repo {
 	color: var(--portfolio-muted);
 	font-size: 11px;
 }
 
 .portfolio-project-card a {
-	margin-top: 12px;
+	align-self: flex-start;
+	margin-top: 10px;
 	color: var(--portfolio-accent);
 	font-size: 12px;
 	font-weight: 800;
 	text-decoration: none;
+}
+
+.portfolio-projects-all {
+	display: inline-flex;
+	align-items: center;
+	gap: 10px;
+	margin-top: 20px;
+	padding: 11px 16px;
+	border: 1px solid var(--portfolio-accent);
+	border-radius: 7px;
+	background: var(--portfolio-accent);
+	color: white;
+	font: inherit;
+	font-size: 13px;
+	font-weight: 800;
+	cursor: pointer;
+	transition: background 160ms ease, transform 160ms ease;
+}
+
+.portfolio-projects-all:hover {
+	transform: translateY(-1px);
+	background: #3b56bd;
+}
+
+.projects-dialog {
+	width: min(100%, 1080px);
+}
+
+.portfolio-project-grid-dialog {
+	padding-top: 20px;
 }
 
 .portfolio-education-group + .portfolio-education-group {
@@ -491,8 +600,9 @@
 
 .portfolio-certificate-button {
 	align-self: center;
-	padding: 0;
+	padding: 6px 8px;
 	border: 0;
+	border-radius: 5px;
 	background: none;
 	color: var(--portfolio-accent);
 	font: inherit;
@@ -528,11 +638,9 @@
 	font-size: 13px;
 	font-weight: 750;
 	text-decoration: none;
-}
-
-.portfolio-contact-actions a.portfolio-contact-primary {
-	border-color: var(--portfolio-accent);
-	background: var(--portfolio-accent);
+	transition:
+		background-color 220ms ease,
+		border-color 220ms ease;
 }
 
 .portfolio-footer {
@@ -593,6 +701,24 @@
 	letter-spacing: 0.14em;
 	text-decoration: none;
 	text-transform: uppercase;
+}
+
+.portfolio-dialog-company-row {
+	display: flex;
+	min-height: 38px;
+	align-items: center;
+	gap: 12px;
+}
+
+.portfolio-dialog-logo {
+	display: block;
+	width: 76px;
+	height: 50px;
+	padding: 4px;
+	border: 1px solid var(--portfolio-line);
+	border-radius: 6px;
+	background: white;
+	object-fit: contain;
 }
 
 .portfolio-dialog-close {
@@ -782,7 +908,7 @@
 		width: 58px;
 		height: 58px;
 		grid-row: span 3;
-		border-radius: 17px;
+		border-radius: 0;
 	}
 
 	.portfolio-sidebar h1 {

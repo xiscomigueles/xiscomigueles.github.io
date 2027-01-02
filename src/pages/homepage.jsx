@@ -23,7 +23,9 @@ const Homepage = () => {
 		document.title = info.main.title;
 		document.documentElement.lang = language;
 		const description = document.querySelector('meta[name="description"]');
-		if (description) description.content = info.homepage.description;
+		if (description) {
+			description.content = info.homepage.description.replace(/\s+/g, " ").trim();
+		}
 	}, [info, language]);
 
 	return (
@@ -38,7 +40,7 @@ const Homepage = () => {
 						<ExperienceSection experiences={experience} />
 						<ProjectsSection projects={info.projects} />
 						<EducationSection info={info} />
-						<ContactSection info={info} />
+						<ContactSection />
 						<PortfolioFooter name={info.main.name} />
 					</main>
 				</div>
