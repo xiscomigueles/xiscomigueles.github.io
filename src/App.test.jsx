@@ -57,10 +57,17 @@ describe("Portfolio", () => {
 		expect(screen.queryByText("Oracle Certified Professional: Java SE 21")).not.toBeInTheDocument();
 		const qualifications = screen.getByText("Formaciones").parentElement;
 		expect(within(qualifications).getByText("9")).toBeInTheDocument();
-		expect(screen.getByRole("link", { name: /Grupo Solutia.*Perfil de la empresa/ }))
-			.toHaveAttribute("href", "https://www.linkedin.com/company/solutia-innovaworld-technologies/");
-		expect(screen.getByRole("link", { name: /NTT DATA.*Perfil de la empresa/ }))
+		const experienceButtons = screen.getAllByRole("button", {
+			name: "Ver experiencia completa",
+		});
+		fireEvent.click(experienceButtons[1]);
+		const nttDialog = screen.getByRole("dialog", { name: /Programador de Prácticas/ });
+		expect(within(nttDialog).getByRole("link", { name: "Perfil de la empresa ↗" }))
 			.toHaveAttribute("href", "https://www.linkedin.com/company/nttdata/");
+		expect(nttDialog.querySelector(".portfolio-dialog-logo")).toHaveAttribute(
+			"src",
+			"/assets/logos/nttdata.png",
+		);
 	});
 
 	it("previews course certificates inside an accessible dialog", () => {
@@ -97,6 +104,10 @@ describe("Portfolio", () => {
 		const companyLink = within(dialog).getByRole("link", {
 			name: "Perfil de la empresa ↗",
 		});
+		expect(dialog.querySelector(".portfolio-dialog-logo")).toHaveAttribute(
+			"src",
+			"/assets/logos/grupoSolutia.png",
+		);
 		expect(closeButton).toHaveFocus();
 		fireEvent.keyDown(document, { key: "Tab", shiftKey: true });
 		expect(companyLink).toHaveFocus();

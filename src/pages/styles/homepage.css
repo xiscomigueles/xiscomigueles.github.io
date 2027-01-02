@@ -24,6 +24,20 @@
 	outline-offset: 3px;
 }
 
+.portfolio-page button {
+	transition:
+		color 160ms ease,
+		background-color 160ms ease,
+		border-color 160ms ease,
+		box-shadow 160ms ease,
+		transform 160ms ease;
+}
+
+.portfolio-page button:hover:not(:disabled) {
+	transform: translateY(-2px);
+	box-shadow: 0 5px 14px #17243a1c;
+}
+
 .visually-hidden {
 	position: absolute;
 	width: 1px;
@@ -146,9 +160,11 @@
 	height: 76px;
 	place-items: center;
 	overflow: hidden;
-	border: 2px solid var(--portfolio-accent);
+	padding: 3px;
+	border: 1px solid #dce4ff;
 	border-radius: 0;
-	background: var(--portfolio-pale);
+	background: white;
+	box-shadow: 0 5px 14px #17243a16, 3px 3px 0 var(--portfolio-pale);
 }
 
 .portfolio-avatar {
@@ -221,6 +237,13 @@
 	font-weight: 700;
 	text-align: center;
 	text-decoration: none;
+}
+
+.portfolio-side-contact:hover,
+.portfolio-contact-actions a:hover,
+.portfolio-project-card > a:hover {
+	transform: translateY(-2px);
+	box-shadow: 0 5px 14px #17243a1c;
 }
 
 .portfolio-main {
@@ -335,32 +358,6 @@
 	padding-bottom: 0;
 }
 
-.portfolio-event-heading {
-	display: flex;
-	align-items: flex-start;
-	justify-content: space-between;
-	gap: 16px;
-}
-
-.portfolio-event-logo {
-	display: grid;
-	width: 64px;
-	height: 48px;
-	flex: 0 0 auto;
-	place-items: center;
-	padding: 6px;
-	border: 1px solid var(--portfolio-line);
-	border-radius: 8px;
-	background: white;
-}
-
-.portfolio-event-logo img {
-	display: block;
-	max-width: 100%;
-	max-height: 100%;
-	object-fit: contain;
-}
-
 .portfolio-event:before {
 	position: absolute;
 	top: 6px;
@@ -393,14 +390,21 @@
 
 .portfolio-text-button {
 	margin-top: 11px;
-	padding: 0;
+	padding: 4px 6px;
 	border: 0;
+	border-radius: 5px;
 	background: none;
 	color: var(--portfolio-accent);
 	font: inherit;
 	font-size: 13px;
 	font-weight: 750;
 	cursor: pointer;
+}
+
+.portfolio-text-button:hover,
+.portfolio-certificate-button:hover {
+	background: var(--portfolio-pale);
+	color: #354fae;
 }
 
 .portfolio-project-grid {
@@ -591,8 +595,9 @@
 
 .portfolio-certificate-button {
 	align-self: center;
-	padding: 0;
+	padding: 6px 8px;
 	border: 0;
+	border-radius: 5px;
 	background: none;
 	color: var(--portfolio-accent);
 	font: inherit;
@@ -688,6 +693,24 @@
 	letter-spacing: 0.14em;
 	text-decoration: none;
 	text-transform: uppercase;
+}
+
+.portfolio-dialog-company-row {
+	display: flex;
+	min-height: 38px;
+	align-items: center;
+	gap: 12px;
+}
+
+.portfolio-dialog-logo {
+	display: block;
+	width: 76px;
+	height: 50px;
+	padding: 4px;
+	border: 1px solid var(--portfolio-line);
+	border-radius: 6px;
+	background: white;
+	object-fit: contain;
 }
 
 .portfolio-dialog-close {
@@ -942,11 +965,6 @@
 
 	.portfolio-project-card {
 		min-height: 0;
-	}
-
-	.portfolio-event-logo {
-		width: 56px;
-		height: 42px;
 	}
 
 	.portfolio-cert {
