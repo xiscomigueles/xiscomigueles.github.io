@@ -31,7 +31,7 @@ const EducationSection = ({ info }) => {
 			</div>
 			<div className="portfolio-education-group">
 				<h3>{info.courses_header.title}</h3>
-				<div className="portfolio-cert-list">
+				<div className="portfolio-cert-list portfolio-course-grid">
 					{info.courses.map((course) => (
 						<div className="portfolio-cert" key={course.name}>
 							<strong>{course.name}</strong>

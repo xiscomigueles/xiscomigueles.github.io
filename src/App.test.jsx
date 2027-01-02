@@ -67,7 +67,7 @@ describe("Portfolio", () => {
 		expect(viewAllButton).toHaveFocus();
 	});
 
-	it("removes Oracle from education and keeps employer logos visible", () => {
+	it("removes Oracle from education and shows employer profiles without logos", () => {
 		renderApp();
 
 		expect(screen.queryByText("Oracle Certified Professional: Java SE 21")).not.toBeInTheDocument();
@@ -80,10 +80,7 @@ describe("Portfolio", () => {
 		const nttDialog = screen.getByRole("dialog", { name: /Programador de Prácticas/ });
 		expect(within(nttDialog).getByRole("link", { name: "Perfil de la empresa ↗" }))
 			.toHaveAttribute("href", "https://www.linkedin.com/company/nttdata/");
-		expect(nttDialog.querySelector(".portfolio-dialog-logo")).toHaveAttribute(
-			"src",
-			"/assets/logos/nttdata.png",
-		);
+		expect(nttDialog.querySelector(".portfolio-dialog-logo")).not.toBeInTheDocument();
 	});
 
 	it("previews course certificates inside an accessible dialog", () => {
@@ -120,10 +117,7 @@ describe("Portfolio", () => {
 		const companyLink = within(dialog).getByRole("link", {
 			name: "Perfil de la empresa ↗",
 		});
-		expect(dialog.querySelector(".portfolio-dialog-logo")).toHaveAttribute(
-			"src",
-			"/assets/logos/grupoSolutia.png",
-		);
+		expect(dialog.querySelector(".portfolio-dialog-logo")).not.toBeInTheDocument();
 		expect(closeButton).toHaveFocus();
 		fireEvent.keyDown(document, { key: "Tab", shiftKey: true });
 		expect(companyLink).toHaveFocus();

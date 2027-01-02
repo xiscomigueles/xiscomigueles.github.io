@@ -179,7 +179,6 @@ const INFO = {
 		readButton: "Read More",
 		list: [
 			{
-				logo: "/assets/logos/deloitte.jpg",
 				companyLink: "https://www.deloitte.com/",
 				date: "15/03/2026 - Present",
 				title: "Full-Stack Developer - Deloitte",
@@ -276,7 +275,6 @@ const INFO = {
 				),
 			},
 			{
-				logo: "/assets/logos/grupoSolutia.png",
 				companyLink: "https://www.linkedin.com/company/solutia-innovaworld-technologies/",
 				date: "09/11/2023 - 14/03/2026",
 				title: "Full-Stack Developer - Grupo Solutia",
@@ -363,7 +361,6 @@ const INFO = {
 				),
 			},
 			{
-				logo: "/assets/logos/nttdata.png",
 				companyLink: "https://www.linkedin.com/company/nttdata/",
 				date: "03/02/2023 - 07/01/2023",
 				title: "Intern Developer - NTT DATA",
