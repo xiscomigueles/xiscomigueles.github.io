@@ -12,7 +12,7 @@ const ProfileSidebar = ({ info }) => {
 				<img
 					className="portfolio-avatar"
 					src="/assets/images/FotosMigueles/GraduacionImagen.jpg"
-					alt={language === "en" ? "Graduation portrait" : "Foto de graduación"}
+					alt={language === "en" ? "Portrait of Francisco" : "Foto de Francisco"}
 				/>
 			</div>
 			<h1>{info.main.name}</h1>

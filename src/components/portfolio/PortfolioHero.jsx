@@ -20,9 +20,7 @@ const PortfolioHero = ({ info }) => {
 					{ value: info.projects.length, label: copy.stats[1] },
 					{
 						value:
-							info.studies.length +
-							info.other_studies.length +
-							info.courses.length,
+							info.studies.length + info.other_studies.length + info.courses.length,
 						label: copy.stats[2],
 					},
 				].map(({ value, label }) => (

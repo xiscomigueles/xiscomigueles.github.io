@@ -51,12 +51,6 @@ const INFO = {
 
 	studies: [
 		{
-			title: "Oracle Certified Professional: Java SE 21",
-			institution: "Oracle University",
-			timeframe: "En proceso...",
-			logo: "/assets/logos/Oracle.png",
-		},
-		{
 			title: "Ingeniería del Software - Ingeniería Informática",
 			institution: "Universidad de Sevilla",
 			timeframe: "Septiembre 2019 - Julio 2023",

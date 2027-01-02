@@ -21,7 +21,7 @@ describe("Portfolio", () => {
 		expect(screen.getByText("Trabajando")).toBeInTheDocument();
 		expect(screen.getByRole("complementary").querySelector("img")).toHaveAttribute(
 			"src",
-			"/assets/logos/FotitoGibli.png",
+			"/assets/images/FotosMigueles/GraduacionImagen.jpg",
 		);
 		expect(screen.getByRole("navigation", { name: "Navegación principal" })).toBeInTheDocument();
 		expect(screen.getByRole("link", { name: "Experiencia" })).toHaveAttribute(
@@ -31,6 +31,36 @@ describe("Portfolio", () => {
 		expect(screen.getByRole("heading", { name: "Sobre mí" })).toBeInTheDocument();
 		expect(screen.getByRole("heading", { name: "Proyectos" })).toBeInTheDocument();
 		expect(screen.getByRole("heading", { name: "Formación" })).toBeInTheDocument();
+	});
+
+	it("shows six featured projects and opens all projects in an accessible dialog", () => {
+		renderApp();
+
+		const projectsSection = document.querySelector("#proyectos");
+		expect(within(projectsSection).getAllByRole("article")).toHaveLength(6);
+		expect(within(projectsSection).queryByRole("heading", { name: "Gus Gus" })).not.toBeInTheDocument();
+
+		const viewAllButton = screen.getByRole("button", { name: "Ver todos los proyectos" });
+		fireEvent.click(viewAllButton);
+
+		const dialog = screen.getByRole("dialog", { name: "Todos los proyectos" });
+		expect(within(dialog).getAllByRole("article")).toHaveLength(9);
+		expect(within(dialog).getByRole("heading", { name: "Gus Gus" })).toBeInTheDocument();
+		fireEvent.keyDown(document, { key: "Escape" });
+		expect(screen.queryByRole("dialog")).not.toBeInTheDocument();
+		expect(viewAllButton).toHaveFocus();
+	});
+
+	it("removes Oracle from education and keeps employer logos visible", () => {
+		renderApp();
+
+		expect(screen.queryByText("Oracle Certified Professional: Java SE 21")).not.toBeInTheDocument();
+		const qualifications = screen.getByText("Formaciones").parentElement;
+		expect(within(qualifications).getByText("9")).toBeInTheDocument();
+		expect(screen.getByRole("link", { name: /Grupo Solutia.*Perfil de la empresa/ }))
+			.toHaveAttribute("href", "https://www.linkedin.com/company/solutia-innovaworld-technologies/");
+		expect(screen.getByRole("link", { name: /NTT DATA.*Perfil de la empresa/ }))
+			.toHaveAttribute("href", "https://www.linkedin.com/company/nttdata/");
 	});
 
 	it("previews course certificates inside an accessible dialog", () => {

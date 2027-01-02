@@ -19,8 +19,23 @@ const ExperienceSection = ({ experiences }) => {
 				<div className="portfolio-timeline">
 					{experiences.map((job) => (
 						<article className="portfolio-event" key={job.title}>
-							<time>{job.date}</time>
-							<h3>{job.title}</h3>
+							<div className="portfolio-event-heading">
+								<div>
+									<time>{job.date}</time>
+									<h3>{job.title}</h3>
+								</div>
+								{job.logo && (
+									<a
+										className="portfolio-event-logo"
+										href={job.companyLink}
+										target="_blank"
+										rel="noreferrer"
+										aria-label={`${job.title} — ${copy.companyProfile}`}
+									>
+										<img src={job.logo} alt="" />
+									</a>
+								)}
+							</div>
 							<p>{job.description}</p>
 							<button
 								className="portfolio-text-button"

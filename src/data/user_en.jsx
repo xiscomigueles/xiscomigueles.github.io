@@ -50,12 +50,6 @@ const INFO = {
 
 	studies: [
 		{
-			title: "Oracle Certified Professional: Java SE 21",
-			institution: "Oracle University",
-			timeframe: "In progress...",
-			logo: "/assets/logos/Oracle.png",
-		},
-		{
 			title: "Software Engineering - Computer Engineering",
 			institution: "University of Seville",
 			timeframe: "September 2019 - July 2023",
