@@ -172,6 +172,7 @@ const INFO = {
 		{ name: "Helm", diploma: "/assets/documents/diplomas/Helm.png" },
 		{ name: "Istio", diploma: "/assets/documents/diplomas/Istio.png" },
 		{ name: "Kubernetes", diploma: "/assets/documents/diplomas/Kubernetes.png" },
+		{ name: "Python PCAP: Certified Associate in Python Programming", diploma: "/assets/documents/diplomas/PCAP.png" },
 	],
 	articles: {
 		title: "Professional Experience",
@@ -180,10 +181,10 @@ const INFO = {
 			{
 				logo: "/assets/logos/deloitte.jpg",
 				companyLink: "https://www.deloitte.com/",
-				date: "07/2026 - Present",
+				date: "15/03/2026 - Present",
 				title: "Full-Stack Developer - Deloitte",
 				description:
-					"Full-stack development at Deloitte for Getnet Platforms - Components Trade - Santander, covering test automation, microfrontend evolution, AI solutions, and Helix migration coordination.",
+					"Joined Deloitte in March 2026, completing specialized training in Artificial Intelligence, Python, and Angular before joining Getnet Platforms - Components Trade - Santander in July.",
 				keywords: [
 					"Deloitte",
 					"Getnet Platforms",
@@ -195,7 +196,8 @@ const INFO = {
 					"Test Automation",
 					"Artificial Intelligence",
 					"AI Agents",
-					"Helix",
+					"Skills",
+					"Devin AI",
 					"APIs",
 					"Migrations",
 					"Deployments",
@@ -203,8 +205,10 @@ const INFO = {
 				body: (
 					<React.Fragment>
 						<p>
-							Since July 2026, I have worked at <b>Deloitte</b> on the
-							<b> Getnet Platforms - Components Trade - Santander</b> project,
+							I joined <b>Deloitte</b> in March 2026, starting with specialized
+							training in <b>Artificial Intelligence, Python, and Angular</b>.
+							Since July 2026, I have been assigned to the
+							<b> Getnet Platforms – Components Trade – Santander</b> project,
 							contributing to the development, evolution, and automation of
 							enterprise Full-Stack solutions.
 						</p>
@@ -212,62 +216,61 @@ const INFO = {
 						<h3>Test Automation and Quality</h3>
 						<ul>
 							<li>
-								Development of test automation using <b>Python</b> and the
+								Development of test automation in <b>Python</b> using the
 								company&apos;s internal <b>Pytalos</b> framework.
 							</li>
 							<li>
-								Workflow tracking and management, together with the implementation
-								of the actions required to keep automated flows executable and
-								maintainable.
+								Workflow tracking and management, improving execution,
+								maintenance, and efficiency.
 							</li>
 						</ul>
 
-						<h3>Microfrontends and Shared Libraries</h3>
+						<h3>Angular Development and Microfrontends</h3>
 						<ul>
 							<li>
-								Cross-functional implementation of new features across dependent
-								<b> microfrontends</b>, ensuring integration, consistency, and a
-								uniform user experience.
+								Implementation of new features across multiple
+								<b> microfrontends</b>, ensuring integration and consistency.
 							</li>
 							<li>
-								Continuous improvement of a <b>shared Angular library</b>, adding
-								style management and standardization capabilities to support reuse
-								across teams and applications.
+								Evolution of a <b>shared Angular library</b>, incorporating new
+								functionality and style standardization to support reuse across
+								teams and applications.
 							</li>
 						</ul>
 
 						<h3>Artificial Intelligence and Productivity</h3>
-						<p>
-							Integration of <b>AI-based tools</b> across multiple stages of the
-							software development lifecycle, including design, development,
-							testing, documentation, and technical context management. I work
-							with multiple models, agents, and skills, as well as
-							<b> Devin AI Cloud</b> and <b>Devin AI Desktop</b> to improve
-							engineering productivity.
-						</p>
+						<ul>
+							<li>
+								Integration of <b>AI tools</b> across multiple stages of
+								development: analysis, implementation, testing, and documentation.
+							</li>
+							<li>
+								Work with different models, agents, and skills, as well as
+								<b> Devin AI Cloud and Devin AI Desktop</b>, optimizing engineering
+								processes and productivity.
+							</li>
+						</ul>
 
 						<h3>Migration, APIs, and Deployments</h3>
 						<ul>
 							<li>
-								Technical support and guidance for teams involved in the
-								<b> Helix migration</b>, including development of the required APIs.
+								Collaboration on a <b>Salesforce-to-Angular migration</b> planned
+								for six months, contributing to feature adaptation and architecture
+								evolution.
 							</li>
 							<li>
-								API review, quality control, and ongoing monitoring, while managing
-								and coordinating deployments across multiple environments.
-							</li>
-							<li>
-								Adoption of new methodologies and efficient practices, promoting
-								continuous improvement and innovation across teams.
+								Support for the development and integration of <b>required APIs</b>,
+								including review, validation, and monitoring of deployments across
+								different environments.
 							</li>
 						</ul>
 
-						<h3>Impact</h3>
+						<h3>Contribution and Impact</h3>
 						<p>
 							I contribute to platform stability and evolution through automation,
-							reuse, strong architectural practices, and active technical
-							collaboration. I also help identify improvement opportunities and
-							make development and delivery processes more effective.
+							component reuse, strong architectural practices, and the adoption of
+							new technologies, encouraging continuous improvement and collaboration
+							across teams.
 						</p>
 					</React.Fragment>
 				),
@@ -275,7 +278,7 @@ const INFO = {
 			{
 				logo: "/assets/logos/grupoSolutia.png",
 				companyLink: "https://www.linkedin.com/company/solutia-innovaworld-technologies/",
-				date: "11/09/2023 - Present",
+				date: "09/11/2023 - 14/03/2026",
 				title: "Full-Stack Developer - Grupo Solutia",
 				description:
 					"Full Stack Developer with experience in SQL, Java, and front-end development with Web Components (Lit + Vite). Contributed to SAS and Mapfre projects under agile methodologies.",

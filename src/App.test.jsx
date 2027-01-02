@@ -72,7 +72,7 @@ describe("Portfolio", () => {
 
 		expect(screen.queryByText("Oracle Certified Professional: Java SE 21")).not.toBeInTheDocument();
 		const qualifications = screen.getByText("Formaciones").parentElement;
-		expect(within(qualifications).getByText("9")).toBeInTheDocument();
+		expect(within(qualifications).getByText("10")).toBeInTheDocument();
 		const experienceButtons = screen.getAllByRole("button", {
 			name: "Ver experiencia completa",
 		});

@@ -713,8 +713,8 @@
 .portfolio-dialog-logo {
 	display: block;
 	width: 76px;
-	height: 50px;
-	padding: 4px;
+	height: 76px;
+	padding: 6px;
 	border: 1px solid var(--portfolio-line);
 	border-radius: 6px;
 	background: white;
