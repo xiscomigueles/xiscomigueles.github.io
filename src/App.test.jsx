@@ -76,7 +76,7 @@ describe("Portfolio", () => {
 		const experienceButtons = screen.getAllByRole("button", {
 			name: "Ver experiencia completa",
 		});
-		fireEvent.click(experienceButtons[1]);
+		fireEvent.click(experienceButtons[2]);
 		const nttDialog = screen.getByRole("dialog", { name: /Programador de Prácticas/ });
 		expect(within(nttDialog).getByRole("link", { name: "Perfil de la empresa ↗" }))
 			.toHaveAttribute("href", "https://www.linkedin.com/company/nttdata/");
@@ -107,7 +107,7 @@ describe("Portfolio", () => {
 		renderApp();
 		const detailsButton = screen.getAllByRole("button", {
 			name: "Ver experiencia completa",
-		})[0];
+		})[1];
 
 		fireEvent.click(detailsButton);
 

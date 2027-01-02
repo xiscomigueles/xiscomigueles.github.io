@@ -192,6 +192,99 @@ const INFO = {
 		readButton: "Mas infromación",
 		list: [
 			{
+				logo: "/assets/logos/deloitte.jpg",
+				companyLink: "https://www.deloitte.com/",
+				date: "07/2026 - Actualidad",
+				title: "Desarrollador Full-Stack - Deloitte",
+				description:
+					"Desarrollo full-stack en Deloitte para Getnet Platforms - Components Trade - Santander, con automatización de pruebas, evolución de microfrontends, soluciones de IA y coordinación de migraciones Helix.",
+				keywords: [
+					"Deloitte",
+					"Getnet Platforms",
+					"Full-Stack",
+					"Angular",
+					"Microfrontends",
+					"Python",
+					"Pytalos",
+					"Automatización de pruebas",
+					"Inteligencia Artificial",
+					"Agentes de IA",
+					"Helix",
+					"APIs",
+					"Migraciones",
+					"Despliegues",
+				],
+				body: (
+					<React.Fragment>
+						<p>
+							Desde julio de 2026 trabajo en <b>Deloitte</b> dentro del proyecto
+							<b> Getnet Platforms - Components Trade - Santander</b>, participando
+							en el desarrollo, evolución y automatización de soluciones empresariales
+							Full-Stack.
+						</p>
+
+						<h3>Automatización y calidad</h3>
+						<ul>
+							<li>
+								Desarrollo de automatizaciones de pruebas en <b>Python</b> utilizando
+								el framework interno <b>Pytalos</b>.
+							</li>
+							<li>
+								Gestión y seguimiento de flujos de trabajo, además de la implementación
+								de las acciones necesarias para hacerlos ejecutables y mantenibles.
+							</li>
+						</ul>
+
+						<h3>Microfrontends y librería compartida</h3>
+						<ul>
+							<li>
+								Implementación transversal de nuevas funcionalidades en los
+								<b> microfrontends</b> dependientes, garantizando integración,
+								consistencia y una experiencia de usuario uniforme.
+							</li>
+							<li>
+								Evolución continua de una <b>librería Angular compartida</b>,
+								añadiendo funcionalidades de gestión y estandarización de estilos
+								para facilitar su reutilización entre equipos y aplicaciones.
+							</li>
+						</ul>
+
+						<h3>Inteligencia Artificial y productividad</h3>
+						<p>
+							Integración de herramientas basadas en <b>inteligencia artificial</b>
+							{" "}en distintas fases del ciclo de desarrollo: diseño, implementación,
+							pruebas, documentación y gestión del contexto técnico. Trabajo con
+							múltiples modelos, agentes y skills, además de <b>Devin AI Cloud</b>
+							{" "}y <b>Devin AI Desktop</b> para optimizar el trabajo de ingeniería.
+						</p>
+
+						<h3>Migraciones, APIs y despliegues</h3>
+						<ul>
+							<li>
+								Soporte técnico y orientación a otros equipos durante la migración
+								<b> Helix</b>, incluyendo el desarrollo de las APIs requeridas.
+							</li>
+							<li>
+								Revisión, control de calidad y monitorización continua de las APIs,
+								gestionando y coordinando sus despliegues entre distintos entornos.
+							</li>
+							<li>
+								Impulsión de nuevas metodologías y prácticas eficientes, promoviendo
+								la mejora continua y la innovación dentro de los equipos.
+							</li>
+						</ul>
+
+						<h3>Impacto</h3>
+						<p>
+							Contribuyo a la estabilidad y evolución de las plataformas mediante
+							automatización, reutilización, buenas prácticas arquitectónicas y
+							una colaboración técnica activa. También ayudo a identificar oportunidades
+							de mejora y a transformar los procesos de desarrollo y entrega.
+						</p>
+					</React.Fragment>
+				),
+			},
+			{
 				logo: "/assets/logos/grupoSolutia.png",
 				companyLink: "https://www.linkedin.com/company/solutia-innovaworld-technologies/",
 				date: "09/11/2023 - Actualidad",
